@@ -1,0 +1,2 @@
+{"event":"checkout_test","amount_minor":1250,"customer":{"account_number":"FAKE_ACCOUNT"},"headers":{"Authorization":"FAKE_HEADER"},"details":[{"memo":"Routine test","identity":"FAKE_ID"}]}
+{"event":"retry_test","message":"password=FAKE_PLACEHOLDER","status":"retry"}
